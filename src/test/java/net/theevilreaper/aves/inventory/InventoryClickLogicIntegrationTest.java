@@ -1,6 +1,7 @@
 package net.theevilreaper.aves.inventory;
 
 import net.kyori.adventure.text.Component;
+import net.minestom.server.MinecraftServer;
 import net.minestom.server.entity.Player;
 import net.minestom.server.instance.Instance;
 import net.minestom.server.inventory.AbstractInventory;
@@ -135,7 +136,7 @@ class InventoryClickLogicIntegrationTest {
             }
         }
         ClientClickWindowPacket clickWindowPacket = new ClientClickWindowPacket(windowId, 0, (short) slot, (byte) 0,
-                ClientClickWindowPacket.ClickType.PICKUP, HashMap.newHashMap(0), ItemStack.Hash.of(stack));
+                ClientClickWindowPacket.ClickType.PICKUP, HashMap.newHashMap(0), ItemStack.Hash.of(stack, MinecraftServer.getRegistries()));
         player.addPacketToQueue(clickWindowPacket);
         player.interpretPacketQueue();
     }
