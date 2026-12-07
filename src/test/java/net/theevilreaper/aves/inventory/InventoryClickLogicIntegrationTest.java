@@ -34,7 +34,7 @@ class InventoryClickLogicIntegrationTest {
     private static ItemStack testItem;
 
     @BeforeAll
-    static void setup() {
+    static void setup(@NotNull Env env) {
         testItem = ItemStack.builder(Material.DIAMOND)
                 .customName(Component.text("Test Item"))
                 .build();
