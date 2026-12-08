@@ -6,7 +6,7 @@ plugins {
 }
 
 group = "net.theevilreaper"
-version = "1.17.0" // x-release-please-version
+version = "1.17.1" // x-release-please-version
 description = "Aves"
 
 java {
