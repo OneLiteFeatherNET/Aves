@@ -21,7 +21,7 @@ dependencyResolutionManagement {
     }
     versionCatalogs {
         create("libs") {
-            version("bom", "1.9.0")
+            version("bom", "1.9.1")
             version("slf4j", "2.0.20")
             version("cyclonedx", "3.6.1")
 
