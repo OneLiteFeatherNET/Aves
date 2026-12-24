@@ -1,7 +1,6 @@
 package net.theevilreaper.aves.inventory;
 
 import net.kyori.adventure.text.Component;
-import net.minestom.server.item.ItemStack;
 import net.theevilreaper.aves.i18n.TextData;
 import net.theevilreaper.aves.inventory.holder.InventoryHolderImpl;
 import net.kyori.adventure.translation.GlobalTranslator;
