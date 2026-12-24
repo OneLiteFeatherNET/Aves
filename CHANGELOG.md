@@ -1,5 +1,17 @@
 # Changelog
 
+## [1.18.0](https://github.com/OneLiteFeatherNET/Aves/compare/v1.17.1...v1.18.0) (2026-12-24)
+
+
+### Bug Fixes
+
+* **deps:** update dependency net.onelitefeather:mycelium-bom to v1.10.0 ([#154](https://github.com/OneLiteFeatherNET/Aves/issues/154)) ([0e7ea2f](https://github.com/OneLiteFeatherNET/Aves/commit/0e7ea2fdbb325415112a3eb4f3632d42ac316620))
+
+
+### Miscellaneous Chores
+
+* release 1.18.0 ([b15e6a7](https://github.com/OneLiteFeatherNET/Aves/commit/b15e6a7f0bd646bde70481eefc7a8a959cc2a15f))
+
 ## [1.17.1](https://github.com/OneLiteFeatherNET/Aves/compare/v1.17.0...v1.17.1) (2026-12-08)
 
 
